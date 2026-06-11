@@ -1,0 +1,19 @@
+
+> stellar-support-console@0.1.0 dev:client
+> vite --host 127.0.0.1 --port 5173
+
+Port 5173 is in use, trying another one...
+
+  [32m[1mVITE[22m v7.3.5[39m  [2mready in [0m[1m253[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5174[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m7:55:41 PM[22m [36m[1m[vite][22m[39m [32mvite.config.ts changed, restarting server...[39m
+[2m7:55:41 PM[22m [36m[1m[vite][22m[39m server restarted.
+[2m8:01:58 PM[22m [36m[1m[vite][22m[39m changed tsconfig file detected: C:/Users/PC/Documents/Forms-Stellar/client/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[2m8:01:58 PM[22m [36m[1m[vite][22m[39m [32mvite.config.ts changed, restarting server...[39m
+[2m8:01:58 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m8:01:58 PM[22m [36m[1m[vite][22m[39m server restarted.
+[2m8:03:33 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mstellar-support-console/client/dist/index.html[22m
+[2m8:03:34 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mstellar-support-console/client/dist/index.html[22m
+[2m8:03:34 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mstellar-support-console/client/dist/index.html[22m

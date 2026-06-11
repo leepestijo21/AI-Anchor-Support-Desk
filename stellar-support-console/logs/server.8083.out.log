@@ -1,0 +1,1 @@
+[2m2026-06-11T11:52:32.563734Z[0m [31mERROR[0m [2mtower_http::trace::on_failure[0m[2m:[0m response failed [3mclassification[0m[2m=[0mStatus code: 502 Bad Gateway [3mlatency[0m[2m=[0m24 ms

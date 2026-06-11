@@ -1,0 +1,15 @@
+{
+  "name": "stellarx-workbook-guides",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:application-guide": "node build_stellarx_workbook.mjs",
+    "build:application-guide-v3": "node build_stellarx_workbook_v3.mjs",
+    "build:duplicate-prompts": "node build_duplicate_aware_prompts_workbook.mjs",
+    "build:duplicate-projects": "node build_stellarx_duplicate_aware_projects_workbook.mjs"
+  },
+  "dependencies": {
+    "@oai/artifact-tool": "*"
+  }
+}
